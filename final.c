@@ -442,7 +442,12 @@ void first_fit()
     printf("\n===== MEMORY MANAGEMENT (FIRST FIT) =====\n");
     setColor(7);
 
-    printf("Enter number of processes: ");
+    printf("\n===== BLOCKS =====\n");
+    for(int i = 0 ; i < 5 ; i++){
+        printf("[%d]", mem[i]);
+    }
+
+    printf("\nEnter number of processes: ");
     scanf("%d", &n);
 
     for (int i = 0; i < n; i++)
